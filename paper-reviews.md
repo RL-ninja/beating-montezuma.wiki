@@ -6,6 +6,7 @@
 
 ## FeUdal Networks for Hierarchical Reinforcement Learning
 
+## UNREAL
 
 ## Feature Control as Intrinsic Motivation
 ## Evolution Strategies
