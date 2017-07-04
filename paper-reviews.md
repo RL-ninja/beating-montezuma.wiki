@@ -1,0 +1,14 @@
+## Beating Atari with Natural Language Guided Reinforcement Learning
+
+## Count-Based Exploration with Neural Density Models
+
+## Hierarchical Deep Reinforcement Learning: Integrating Temporal Abstraction and Intrinsic Motivation
+
+## FeUdal Networks for Hierarchical Reinforcement Learning
+
+
+## Feature Control as Intrinsic Motivation
+## Evolution Strategies
+## Count-Based Exploration 2016
+## Micro-Objective Learning
+## Human Checkpoint Replay
