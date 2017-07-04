@@ -2,6 +2,7 @@
 
 ## Count-Based Exploration with Neural Density Models
 Intrinsic reward can be harmful when reward is dense.
+Context Tree Switching (CTS) vs. PixelCNN
 
 ## Hierarchical Deep Reinforcement Learning: Integrating Temporal Abstraction and Intrinsic Motivation
 
