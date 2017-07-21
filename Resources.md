@@ -4,7 +4,7 @@
 ### slides
 - https://www.slideshare.net/sotetsukoyamada/montezumas-revenge-nips2016
 - https://www.slideshare.net/ItsukaraIitsuka/drl-challenge-on-montezumas-revenge
-
+https://arxiv.org/pdf/1611.04717.pdf
 ### [papers](http://www.arxiv-sanity.com/search?q=montezuma%27s+revenge)
 - Intrinsic Motivation: https://arxiv.org/pdf/1606.01868.pdf
 - Hierarchical RL: https://arxiv.org/pdf/1611.05397.pdf
