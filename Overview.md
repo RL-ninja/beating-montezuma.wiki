@@ -15,3 +15,11 @@ Enemies that do not disappear after they kill Panama Joe (starting with level 5)
 The player can reach only the left half of the pyramid in level 1, and only the right half in level 2. Starting with level 3, the entire pyramid is open for exploration.
 
 [source](https://en.wikipedia.org/wiki/Montezuma%27s_Revenge_(video_game))
+
+### Items
+- Hammer: If Joe touches a hammer, the killer creatures get harmless for a short time and are displayed in grey.
+- Jewel: Joe gets 1000 points for each jewel collected.
+- Key: Only the key with the same colour fits into each door. Their colours are red, dark blue and bright blue.
+- Sword: If Joe has a sword, he can eliminate a killer creature when touching it.
+- Torch: The torch lights the dark rooms.
+
