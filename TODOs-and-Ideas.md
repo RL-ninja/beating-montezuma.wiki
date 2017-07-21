@@ -21,6 +21,8 @@
 	* [ ] publish results (play video, blogpost)
 
 # ideas
+- reward function learning (inverse RL)
+- bonus for surviving
 - objects detection
 - attention model
 - transfer learning
