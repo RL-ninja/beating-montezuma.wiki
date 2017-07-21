@@ -1,4 +1,14 @@
 ## Todos
+- By Aug 10th
+	* [ ] publish results (play video, blogpost)
+- By Aug 3rd:
+- By July 27th:
+
+- By July 20th: 9:30pm:
+	* [x] DH: modularize paac.py
+	* [x] DH: integrate CTS to paac.py
+	* [?] Sangjin: try MOL bonus
+	* [?] HG: try feature control bonus
 - [x] July 5th Wed, 6:10-7:10pm:
 	* [x] [play Montezuma's Revenge yourself](http://www.free80sarcade.com/2600_Montezumas_Revenge.php) 
 	* [x] train any algorithm of your choice on Montezuma's Revenge and share results (testing environment shared here)
@@ -10,15 +20,6 @@
 	* [x] DH: [FeUdal Networks](https://arxiv.org/abs/1703.01161v1)
 	* [x] HG: [UNREAL](https://arxiv.org/abs/1611.05397]
 
-- By July 20th: 9:30pm:
-	* [x] DH: modularize paac.py
-	* [x] DH: integrate CTS to paac.py
-	* [ ] Sangjin: try MOL bonus
-	* [ ] HG: try feature control bonus
-- By July 27th:
-- By Aug 3rd: 
-- By Aug 10th
-	* [ ] publish results (play video, blogpost)
 
 # ideas
 - reward function learning (inverse RL)
